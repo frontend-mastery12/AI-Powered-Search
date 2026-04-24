@@ -1,3 +1,6 @@
+    
+![Homepage Screenshot](https://github.com/frontend-mastery12/AI-Powered-Search/blob/1bd6a8f99acd830dcf790ea39fd361486301201f/AI%20Search%20App.png)
+
 # 🔍 Build a Free AI-Powered Search App in React — No Backend, Unlimited API (2026)
 
 ## Overview
@@ -94,8 +97,8 @@ Stream Closes → Final Response Displayed
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/frontend-mastery12/<repo-name>.git
-cd <repo-name>
+git clone https://github.com/frontend-mastery12/AI-Powered-Search.git
+cd <AI-Powered-Search>
 ```
 
 ### 2. Install Dependencies
